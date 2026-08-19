@@ -1,0 +1,44 @@
+name: ayan_electronics
+description: "Ayan Electronics - Your one-stop shop for electronics parts."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.2
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  intl: ^0.19.0
+  image_picker: ^1.1.2
+  path_provider: ^2.1.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/hero_section_background.png
+    - assets/images/icon.png
+    - assets/images/slide_show_1.png
+    - assets/images/slide_show_2.png
+    - assets/images/slide_show_3.png
+    - assets/images/slide_show_4.png
+    - assets/images/business_details.png   # <-- new image
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/icon.png"
+  adaptive_icon_background: "#00BFA5"
+  adaptive_icon_foreground: "assets/images/icon.png"
